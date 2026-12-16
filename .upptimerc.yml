@@ -2,14 +2,19 @@ owner: rcpch
 repo: digital-growth-charts-upptime
 
 sites:
-  - name: growth.rcpch.ac.uk
+  - name: Digital Growth Charts documentation
+    slug: growth-rcpch-ac-uk
     url: https://growth.rcpch.ac.uk
     icon: https://raw.githubusercontent.com/rcpch/digital-growth-charts-upptime/master/assets/rcpch192.png
-  - name: api.rcpch.ac.uk (without Auth correctly returns 404)
-    url: https://api.rcpch.ac.uk/v1/growth
+  - name: Digital Growth Charts demo
+    url: https://rcpch.github.io/digital-growth-charts-react-client/
+  - name: Growth API OpenAPI document
+    url: https://rcpch.github.io/digital-growth-charts-server/openapi.json
+  - name: Growth API gateway (no subscription key)
+    url: https://api.rcpch.ac.uk/growth/v1/
     icon: https://raw.githubusercontent.com/rcpch/digital-growth-charts-upptime/master/assets/rcpch192.png
     expectedStatusCodes:
-      - 404
+      - 401
   - name: Growth API (UK WHO)
     url: https://api.rcpch.ac.uk/growth/v1/uk-who/calculation
     method: POST
@@ -36,22 +41,17 @@ sites:
     url: 'https://api.rcpch.ac.uk/postcodes/postcodes/W1A1AA'
     headers:
       - "Ocp-Apim-Subscription-Key: $POSTCODES_API_KEY"
-    
 
 assignees:
   - pacharanero
   - mbarton
 
 status-website:
-  # Add your custom domain below, or remove the next line if you don't have a domain
-  # cname: demo.upptime.js.org
-  # Uncomment the following line if you don't have a custom domain and add your repo name
   baseUrl: /digital-growth-charts-upptime
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
   name: RCPCH Digital Growth Charts Service Status
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub Actions."
-  introMessage: "This page displays service status for the RCPCH Digital Growth Charts"
-  navbar:
+  introTitle: "RCPCH Digital Growth Charts service status"
+  introMessage: "Uptime for the Growth API, chart demo, documentation and other RCPCH services."
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
