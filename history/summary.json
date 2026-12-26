@@ -94,13 +94,13 @@
     "url": "https://forum.rcpch.tech/",
     "icon": "https://raw.githubusercontent.com/rcpch/digital-growth-charts-upptime/master/assets/rcpch192.png",
     "slug": "forum-rcpch-tech",
-    "status": "up",
+    "status": "down",
     "uptime": "99.91%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.91%",
-    "time": 850,
+    "time": 849,
     "timeDay": 1000,
     "timeWeek": 850,
     "timeMonth": 817,
@@ -113,7 +113,8 @@
       "2026-02-26": 154,
       "2026-07-29": 34,
       "2026-08-26": 19,
-      "2026-12-07": 6
+      "2026-12-07": 6,
+      "2026-12-26": 0
     }
   },
   {
@@ -122,7 +123,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.rcpch.ac.uk.ico",
     "slug": "ollama",
     "status": "up",
-    "uptime": "98.00%",
+    "uptime": "98.01%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
